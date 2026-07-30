@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Drive Awake | Smart Steering Cover</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="noise"></div>
+
+<div class="cursor"></div>
+
+<div class="background-gradient"></div>
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-circle-notch"></i>
+
+<span>DriveAwake</span>
+
+</div>
+
+<ul>
+
+<li><a href="#technology">Technology</a></li>
+
+<li><a href="#sensors">Sensors</a></li>
+
+<li><a href="#camera">Vision AI</a></li>
+
+<li><a href="#mobile">App</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<a class="buyButton">Pre-Order</a>
+
+</nav>
+
+<section class="hero">
+
+<div class="heroText">
+
+<h3>Next Generation Safety</h3>
+
+<h1>
+
+The Intelligent Steering Wheel Cover
+
+</h1>
+
+<p>
+
+A revolutionary IoT system capable of detecting fatigue,
+
+microsleep, abnormal heart rate and driver distraction
+
+before an accident happens.
+
+</p>
+
+<div class="heroButtons">
+
+<button class="primary">
+
+Discover
+
+</button>
+
+<button class="secondary">
+
+Watch Demo
+
+</button>
+
+</div>
+
+</div>
+
+<div class="heroImage">
+
+<div class="ring1"></div>
+
+<div class="ring2"></div>
+
+<div class="ring3"></div>
+
+<img src="https://interborders.com/storage/posts/T8iFm1Es6dK30FGek7U821xTpKnqm0IiYHSG6Am5.jpg">
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="sectionTitle">
+
+<h2>Designed for Human Life</h2>
+
+<p>
+
+More than a steering wheel cover.
+
+An intelligent companion capable of understanding the driver's physical condition.
+
+</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+<h3>Heart Rate</h3>
+
+<p>
+
+Continuous monitoring through embedded biosensors.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-lungs"></i>
+
+<h3>Respiration</h3>
+
+<p>
+
+Detect abnormal breathing patterns in real time.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-temperature-half"></i>
+
+<h3>Temperature</h3>
+
+<p>
+
+Measure body temperature variations instantly.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-hand"></i>
+
+<h3>Grip Pressure</h3>
+
+<p>
+
+Analyze steering grip force to identify fatigue.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="technology" class="technology">
+
+<div class="left">
+
+<h2>
+
+Artificial Intelligence
+
+</h2>
+
+<p>
+
+Our proprietary AI continuously combines physiological data,
+
+camera vision and steering behavior to estimate fatigue with
+
+high precision.
+
+</p>
+
+<button>
+
+Explore AI
+
+</button>
+
+</div>
+
+<div class="right">
+
+<div class="glass">
+
+<h3>
+
+120+
+
+</h3>
+
+<p>
+
+Biometric parameters analyzed every second.
+
+</p>
+
+</div>
+
+<div class="glass">
+
+<h3>
+
+97%
+
+</h3>
+
+<p>
+
+Estimated microsleep detection accuracy.
+
+</p>
+
+</div>
+
+<div class="glass">
+
+<h3>
+
+0.8s
+
+</h3>
+
+<p>
+
+Average response time.
+
+</p>
+
+</div>
+
+</div>
+ <div class="dashboard">
+
+<div class="dashboardHeader">
+
+<h3>LIVE DRIVER STATUS</h3>
+
+<div class="status"></div>
+
+</div>
+
+<div class="metric">
+
+<span>Heart Rate</span>
+
+<b id="heartRate">72 BPM</b>
+
+</div>
+
+<div class="metric">
+
+<span>Respiration</span>
+
+<b id="respiration">15 RPM</b>
+
+</div>
+
+<div class="metric">
+
+<span>Temperature</span>
+
+<b id="temperature">36.5°C</b>
+
+</div>
+
+<div class="metric">
+
+<span>Stress</span>
+
+<b id="stress">Normal</b>
+
+</div>
+
+<div class="metric">
+
+<span>Microsleep Risk</span>
+
+<b id="risk">LOW</b>
+
+</div>
+
+<div class="progressBar">
+
+<div id="progress"></div>
+
+</div>
+
+</div> 
+
+</section>
+
+<section id="sensors" class="sensorSection">
+
+<h2>
+
+Integrated Sensor Network
+
+</h2>
+
+<div class="sensorGrid">
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-heart"></i>
+
+</div>
+
+<h3>
+
+MAX30102
+
+</h3>
+
+<p>
+
+Heart Rate
+
+Blood Oxygen
+
+</p>
+
+</div>
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-wave-square"></i>
+
+</div>
+
+<h3>
+
+ECG
+
+</h3>
+
+<p>
+
+Electrocardiogram
+
+</p>
+
+</div>
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-temperature-three-quarters"></i>
+
+</div>
+
+<h3>
+
+Temperature
+
+</h3>
+
+<p>
+
+Driver body monitoring
+
+</p>
+
+</div>
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-gauge-high"></i>
+
+</div>
+
+<h3>
+
+Pressure Sensor
+
+</h3>
+
+<p>
+
+Grip detection
+
+</p>
+
+</div>
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-camera"></i>
+
+</div>
+
+<h3>
+
+ESP32 Camera
+
+</h3>
+
+<p>
+
+Computer Vision
+
+</p>
+
+</div>
+
+<div class="sensor">
+
+<div class="icon">
+
+<i class="fa-solid fa-microchip"></i>
+
+</div>
+
+<h3>
+
+ESP32
+
+</h3>
+
+<p>
+
+Edge Artificial Intelligence
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="camera" class="camera">
+
+<div class="cameraLeft">
+
+<h2>
+
+Vision AI
+
+</h2>
+
+<p>
+
+The integrated camera analyzes eye closure,
+
+head position and facial expressions
+
+to confirm driver fatigue.
+
+</p>
+
+<ul>
+
+<li>Eye tracking</li>
+
+<li>Face detection</li>
+
+<li>Head movement</li>
+
+<li>Yawning detection</li>
+
+<li>Blink analysis</li>
+
+</ul>
+
+</div>
+
+<div class="cameraRight">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlHwN3kSTyT2k68R_nMQ42newQri13NLbDUvED8VD2ntyBWZTnozCN1_M&s=10">
+
+</div>
+
+</section>
+
+<section id="mobile" class="mobile">
+
+<div class="phone">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop">
+
+</div>
+
+<div class="mobileText">
+
+<h2>
+
+Mobile Application
+
+</h2>
+
+<p>
+
+Receive instant alerts,
+
+monitor health history,
+
+configure alarms
+
+and receive emergency notifications.
+
+</p>
+
+<div class="features">
+
+<div>
+
+<i class="fa-solid fa-bell"></i>
+
+Alerts
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-chart-line"></i>
+
+Statistics
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-location-dot"></i>
+
+GPS
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-cloud"></i>
+
+Cloud Sync
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>
+
+Every Second Counts.
+
+</h2>
+
+<p>
+
+Protect drivers before fatigue becomes an accident.
+
+</p>
+
+<button>
+
+Join The Future
+
+</button>
+
+</section>
+
+<footer id="contact">
+
+<h2>
+
+DriveAwake
+
+</h2>
+
+<p>
+
+Future Mobility • IoT • Artificial Intelligence
+
+</p>
+
+<div class="social">
+
+<i class="fab fa-linkedin"></i>
+
+<i class="fab fa-github"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-x-twitter"></i>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
